@@ -1,0 +1,29 @@
+*{
+ font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+
+.card-img-top{
+    width: 100%;
+    height: 300px; 
+}
+
+.card-text{
+    text-align: center;
+}
+.card-title{
+    text-align: center;
+    color: brown;
+
+}
+
+.embed{
+    width: 100%;
+    height: 500px;
+}
+.audio{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+}
